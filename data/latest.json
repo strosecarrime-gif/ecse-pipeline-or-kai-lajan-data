@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-10-16",
+  "report_date": "2026-10-20",
   "equities": [
     {
       "company": "The Bank of Nevis Ltd",
@@ -47,7 +47,7 @@
     },
     {
       "company": "TDC Ltd",
-      "close_price": 1.11
+      "close_price": 1.1
     },
     {
       "company": "The West Indies Oil Company Ltd",
