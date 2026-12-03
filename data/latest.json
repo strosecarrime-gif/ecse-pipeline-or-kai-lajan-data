@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-10-23",
+  "report_date": "2026-12-03",
   "equities": [
     {
       "company": "The Bank of Nevis Ltd",
@@ -15,7 +15,7 @@
     },
     {
       "company": "Dominica Electricity Services Ltd",
-      "close_price": 4.25
+      "close_price": 4.0
     },
     {
       "company": "East Caribbean Financial Holding Company Ltd",
@@ -39,7 +39,7 @@
     },
     {
       "company": "St Lucia Electricity Services Ltd",
-      "close_price": 24.0
+      "close_price": 23.95
     },
     {
       "company": "S. L. Horsford & Company Ltd",
@@ -47,11 +47,7 @@
     },
     {
       "company": "TDC Ltd",
-      "close_price": 1.1
-    },
-    {
-      "company": "The West Indies Oil Company Ltd",
-      "close_price": 60.0
+      "close_price": 1.28
     }
   ]
 }
